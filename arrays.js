@@ -42,3 +42,9 @@ console.log(`Updated shoppingList after adding butter: ${shoppingList}`);
 // removing an item from the array using splice method
 shoppingList.splice(3, 1,'mangoes'); // removing eggs from index 3 and adding mangoes
 console.log(`New shoppingList: ${shoppingList}`);
+
+//deleting elements
+shoppingList.pop(); // removes the last element from the array
+console.log(`New Shopping List after removing last item: ${shoppingList}`);
+shoppingList.shift(); // removes the first element from the array
+console.log(`New Shopping List after removing first item: ${shoppingList}`);
