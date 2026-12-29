@@ -48,3 +48,17 @@ shoppingList.pop(); // removes the last element from the array
 console.log(`New Shopping List after removing last item: ${shoppingList}`);
 shoppingList.shift(); // removes the first element from the array
 console.log(`New Shopping List after removing first item: ${shoppingList}`);
+
+// finding elements in an array
+let intArray = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+let findValue = intArray.find(function(e){return e === 5}); // find method returns the first element that satisfies the condition
+let findVal2 = intArray.find(e => e === 10); // using arrow function to find value 10
+console.log(findValue, findVal2); // returns 5 and undefined since 10 is not in the array
+
+//finding the index of an element in an array
+let indexOfValue = intArray.indexOf(7);
+console.log(`Index of 7 in intArray is ${indexOfValue}`); // returns 6 since 7 is at index 6
+
+//sorting an array
+let unsortedArray = [5, 3, 8, 1, 2];
+console.log(`Sorted array: ${unsortedArray.sort()}`); // sorts the array in ascending order
